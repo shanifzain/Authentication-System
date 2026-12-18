@@ -1,0 +1,50 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "john_doe",
+      "email": "john@example.com",
+      "password": "password123",
+      "fullName": "John Doe",
+      "avatar": "",
+      "createdAt": "2026-11-26T10:00:00Z"
+    },
+    {
+      "username": "shanif",
+      "email": "shanifkallay@gmail.com",
+      "password": "123654",
+      "fullName": "muhammed",
+      "avatar": "",
+      "createdAt": "2026-11-26T06:50:55.084Z",
+      "id": "gQNDRz1N4Fg"
+    },
+    {
+      "username": "abu",
+      "email": "abu@gmmail.com",
+      "password": "123456",
+      "fullName": "thahir",
+      "avatar": "",
+      "createdAt": "2026-11-26T09:35:20.821Z",
+      "id": "s1RX6Q6H4iQ"
+    },
+    {
+      "username": "bushra",
+      "email": "bushra@gmail.com",
+      "password": "123654",
+      "fullName": "kallayi",
+      "avatar": "",
+      "createdAt": "2026-11-26T15:05:21.666Z",
+      "id": "PYfBzt_aSIM"
+    },
+    {
+      "username": "abc",
+      "email": "abc@gmail.com",
+      "password": "123456",
+      "fullName": "abcd",
+      "avatar": "",
+      "createdAt": "2026-12-08T07:34:06.396Z",
+      "id": "He8ECc-lUYc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
